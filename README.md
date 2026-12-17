@@ -1,5 +1,5 @@
 # ICT-Project-website-
-Website:Pakistan travel and tourism sites 
+Website: Discover Pakistan (travel and tourism sites in Pakistan)
 
 Group Members: M.Asad Irfan (Leader) , Walija Obaid , Muhammad Waris
 ## Project Description
