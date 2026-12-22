@@ -1,1 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations - Discover Pakistan</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #eef5f0; color: #1f2d24; }
+    header { background: linear-gradient(135deg, #064e2b, #12955a); color: #fff; text-align: center; padding: 48px 16px 80px; }
+    header h1 { margin: 0; font-size: 40px; }
+    nav { margin-top: 20px; }
+    nav a { display: inline-block; color: #fff; text-decoration: none; margin: 4px; padding: 8px 20px; border: 1px solid #fff; border-radius: 30px; }
+    nav a:hover { background: #fff; color: #064e2b; }
+    main { max-width: 960px; margin: -45px auto 24px; padding: 0 16px; }
+    .card { background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    caption { font-size: 22px; font-weight: bold; padding: 20px; color: #064e2b; }
+    th, td { padding: 16px; text-align: left; }
+    th { background: #064e2b; color: #fff; text-transform: uppercase; font-size: 13px; letter-spacing: 1px; }
+    td { border-bottom: 1px solid #e1ece5; }
+    tbody tr:nth-child(even) { background: #f6faf7; }
+    tbody tr:hover { background: #ddf0e4; }
+    .place { font-weight: bold; }
+    .season { display: inline-block; background: #e3f4ea; color: #0b6b3a; padding: 5px 12px; border-radius: 20px; font-size: 14px; }
+    .price { font-weight: bold; color: #b45309; white-space: nowrap; }
+    .note { font-size: 14px; color: #55655b; text-align: center; }
+    footer { background: #064e2b; color: #fff; text-align: center; padding: 18px; }
+    .highlights { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .box { background: #fff; border-radius: 16px; padding: 20px; text-align: center; border-top: 5px solid #f59e0b; box-shadow: 0 8px 20px rgba(0,0,0,0.10); transition: transform 0.2s; }
+    .box:hover { transform: translateY(-6px); }
+    .box b { display: block; font-size: 20px; color: #064e2b; margin-top: 6px; }
+    .icon { font-size: 34px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Discover Pakistan</h1>
+    <p>Find your next adventure and compare top destinations</p>
+  </header>
+
+  <main>
+    <section class="highlights">
+      <div class="box"><span class="icon">🏔️</span><b>Mountains</b>Hunza and Skardu</div>
+      <div class="box"><span class="icon">🏛️</span><b>History</b>Lahore and Mohenjo-daro</div>
+      <div class="box"><span class="icon">🏖️</span><b>Beaches</b>Gwadar coast</div>
+    </section>
+    <div class="card">
+      <table>
+        <caption>Tourist Destinations Comparison</caption>
+        <thead>
+          <tr>
+            <th scope="col">Destination</th>
+            <th scope="col">Region</th>
+            <th scope="col">Best Season</th>
+            <th scope="col">Estimated Budget (PKR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="place">🏛️ Lahore</td><td>Punjab</td><td><span class="season">Oct - Mar</span></td><td class="price">100,000 - 130,000</td></tr>
+          <tr><td class="place">🌲 Murree</td><td>Punjab</td><td><span class="season">All year</span></td><td class="price">100,000 - 140,000</td></tr>
+          <tr><td class="place">🏞️ Swat Valley</td><td>Khyber Pakhtunkhwa</td><td><span class="season">Apr - Oct</span></td><td class="price">110,000 - 150,000</td></tr>
+          <tr><td class="place">⛰️ Naran Kaghan</td><td>Khyber Pakhtunkhwa</td><td><span class="season">Jun - Sep</span></td><td class="price">120,000 - 160,000</td></tr>
+          <tr><td class="place">🌊 Neelum Valley</td><td>Azad Kashmir</td><td><span class="season">May - Sep</span></td><td class="price">130,000 - 170,000</td></tr>
+          <tr><td class="place">🏺 Mohenjo-daro</td><td>Sindh</td><td><span class="season">Nov - Feb</span></td><td class="price">130,000 - 180,000</td></tr>
+          <tr><td class="place">🏔️ Hunza Valley</td><td>Gilgit-Baltistan</td><td><span class="season">Apr - Oct</span></td><td class="price">150,000 - 220,000</td></tr>
+          <tr><td class="place">🏜️ Skardu</td><td>Gilgit-Baltistan</td><td><span class="season">May - Sep</span></td><td class="price">170,000 - 250,000</td></tr>
+          <tr><td class="place">🏖️ Gwadar</td><td>Balochistan</td><td><span class="season">Nov - Feb</span></td><td class="price">180,000 - 260,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Estimated premium trip budget per person, 3 to 5 days from Islamabad. Actual costs vary.</p>
+  </main>
+
+  <footer>Discover Pakistan - ICT Project</footer>
+</body>
+</html>
 
