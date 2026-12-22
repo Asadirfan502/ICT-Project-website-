@@ -31,6 +31,22 @@
     .box:hover { transform: translateY(-6px); }
     .box b { display: block; font-size: 20px; color: #064e2b; margin-top: 6px; }
     .icon { font-size: 34px; }
+
+    /* Mobile: each table row becomes a card */
+    @media (max-width: 640px) {
+      header h1 { font-size: 30px; }
+      .card { background: none; box-shadow: none; overflow: visible; }
+      table, caption, tbody, tr, td { display: block; }
+      caption { background: #fff; border-radius: 16px; margin-bottom: 12px; }
+      thead { display: none; }
+      tbody tr, tbody tr:nth-child(even) { background: #fff; border-radius: 16px; margin-bottom: 14px; padding: 8px 0; box-shadow: 0 6px 16px rgba(0,0,0,0.10); }
+      td { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 16px; border: 0; text-align: right; }
+      td.place { display: block; text-align: left; font-size: 19px; border-bottom: 2px solid #e1ece5; }
+      td:nth-child(2)::before { content: "Region"; }
+      td:nth-child(3)::before { content: "Best Season"; }
+      td:nth-child(4)::before { content: "Budget (PKR)"; }
+      td:not(.place)::before { font-weight: bold; color: #064e2b; text-align: left; }
+    }
   </style>
 </head>
 <body>
