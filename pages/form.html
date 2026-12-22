@@ -1,66 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Plan Your Trip | Discover Pakistan</title>
-  <link rel="stylesheet" href="../css/form.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discover Pakistan | Plan Your Trip</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
 </head>
-<body>
 
-  <header class="site-header">
-    <nav class="nav" aria-label="Main navigation">
-      <a href="../index.html">Home</a>
-      <a href="table.html">Destinations</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="form.html" class="active">Plan your trip</a>
-    </nav>
-  </header>
+<body class="form-page">
 
-  <main>
-    <section class="form-card">
-      <h1>Plan your trip</h1>
-      <p class="intro">Tell us where you want to go and we will get back to you with ideas.</p>
+    <!-- Header and Navigation -->
 
-      <form id="tripForm" novalidate>
+    <header class="site-header">
 
-        <div class="field">
-          <label for="name">Full name</label>
-          <input type="text" id="name" name="name" placeholder="e.g. Ayesha Khan" autocomplete="name">
-          <span class="error" id="nameError" role="alert"></span>
+        <div class="brand">
+
+            <span class="logo" aria-hidden="true">
+                <span class="logo-sun"></span>
+            </span>
+
+            <h1>Discover Pakistan</h1>
+
         </div>
 
-        <div class="field">
-          <label for="email">Email address</label>
-          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
-          <span class="error" id="emailError" role="alert"></span>
-        </div>
+        <nav>
 
-        <div class="field">
-          <label for="destination">Destination</label>
-          <select id="destination" name="destination">
-            <option value="">Choose a destination</option>
-            <option value="Hunza">Hunza</option>
-            <option value="Skardu">Skardu</option>
-            <option value="Lahore">Lahore</option>
-            <option value="Swat">Swat</option>
-          </select>
-          <span class="error" id="destinationError" role="alert"></span>
-        </div>
-        
-        <div class="field">
-          <label for="budget">Budget (PKR)</label>
-          <input type="number" id="budget" name="budget" placeholder="e.g. 50000" min="5000" inputmode="numeric">
-          <span class="error" id="budgetError" role="alert"></span>
-        </div>
+            <a href="../index.html">Home</a>
 
-        <button type="submit">Submit trip request</button>
-      </form>
+            <a href="table.html">Destinations</a>
 
-      <p id="confirmation" class="confirmation" role="status" hidden></p>
-    </section>
-  </main>
+            <a href="gallery.html">Gallery</a>
 
-  <script src="../js/script.js"></script>
+            <a href="form.html" class="active" aria-current="page">
+                Plan Your Trip
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- Trip Enquiry Form -->
+
+        <section class="form-card">
+
+            <h1>Plan Your Trip</h1>
+
+            <p class="intro">
+                Ready to explore Pakistan? Choose your preferred
+                destination and enter your travel details to
+                start planning your next adventure.
+            </p>
+
+            <form id="tripForm" novalidate>
+
+                <!-- Full Name -->
+
+                <div class="field">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Email Address -->
+
+                <div class="field">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Destination -->
+
+                <div class="field">
+
+                    <label for="destination">Preferred Destination</label>
+
+                    <select id="destination" name="destination" required>
+
+                        <option value="">Choose a destination</option>
+
+                        <option value="Lahore">Lahore</option>
+
+                        <option value="Murree">Murree</option>
+
+                        <option value="Swat Valley">Swat Valley</option>
+
+                        <option value="Naran Kaghan">Naran Kaghan</option>
+
+                        <option value="Neelum Valley">Neelum Valley</option>
+
+                        <option value="Mohenjo-daro">Mohenjo-daro</option>
+
+                        <option value="Hunza Valley">Hunza Valley</option>
+
+                        <option value="Skardu">Skardu</option>
+
+                        <option value="Gwadar">Gwadar</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Travel Budget -->
+
+                <div class="field">
+
+                    <label for="budget">Estimated Budget (PKR)</label>
+
+                    <input
+                        type="number"
+                        id="budget"
+                        name="budget"
+                        placeholder="e.g. 150000"
+                        min="1"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Submit Button -->
+
+                <button type="submit">
+                    Submit Trip Request
+                </button>
+
+            </form>
+
+
+            <!-- Confirmation Message -->
+
+            <p id="confirmation"
+               class="confirmation"
+               role="status"
+               hidden>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+        <p>Discover Pakistan | ICT Semester Project</p>
+    </footer>
+
+
+    <!-- JavaScript Validation -->
+
+    <script src="../js/script.js"></script>
+
 </body>
+
 </html>
