@@ -44,7 +44,7 @@ if (tripForm) {
             "! Your trip request for " + destination +
             " with a budget of PKR " +
             Number(budget).toLocaleString("en-US") +
-            " has been submitted successfully (demo).";
+            " has been submitted successfully.";
 
         confirmation.hidden = false;
 
