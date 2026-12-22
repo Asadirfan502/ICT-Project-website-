@@ -56,17 +56,66 @@ header.site-header {
 }
 
 .logo {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 55px;
-    height: 55px;
+    position: relative;
+    width: 60px;
+    height: 60px;
     flex-shrink: 0;
-    background-color: var(--light-green);
-    color: var(--primary-color);
+    background-color: #e3eddd;
     border: 2px solid white;
     border-radius: 50%;
-    font-size: 32px;
+    overflow: hidden;
+}
+
+/* Large mountain */
+
+.logo::before {
+    content: "";
+    position: absolute;
+    width: 65%;
+    height: 60%;
+    bottom: 20%;
+    left: 7%;
+
+    background: linear-gradient(
+        white 0%,
+        white 30%,
+        #153d2b 30%,
+        #153d2b 100%
+    );
+
+    clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+
+/* Small mountain */
+
+.logo::after {
+    content: "";
+    position: absolute;
+    width: 50%;
+    height: 42%;
+    bottom: 20%;
+    right: 7%;
+
+    background: linear-gradient(
+        white 0%,
+        white 30%,
+        #2e6848 30%,
+        #2e6848 100%
+    );
+
+    clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
+
+/* Sun */
+
+.logo-sun {
+    position: absolute;
+    top: 18%;
+    right: 18%;
+    width: 20%;
+    height: 20%;
+    background-color: #c39b4b;
+    border-radius: 50%;
 }
 
 header h1,
